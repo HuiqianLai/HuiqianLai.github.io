@@ -8,7 +8,7 @@
 {% for id in group.ids %}
 {% for pub in all %}
 {% if pub.id == id %}
-<p class="pub">{{ pub.citation }}{% if pub.link %} [<a href="{{ pub.link }}" target="_blank" rel="noopener">link</a>]{% endif %}{% if pub.status %} <span class="pub-status">{{ pub.status }}</span>{% endif %}{% if pub.award %} <span class="pub-award">{{ pub.award }}</span>{% endif %}{% if pub.media %} <span class="pub-media">{{ pub.media }}</span>{% endif %}</p>
+<p class="pub">{{ pub.citation }}{% if pub.link %} [<a href="{{ pub.link }}" target="_blank" rel="noopener">link</a>]{% endif %}{% if pub.arxiv %} [<a href="{{ pub.arxiv }}" target="_blank" rel="noopener">arXiv</a>]{% endif %}{% if pub.status %} <span class="pub-status">{{ pub.status }}</span>{% endif %}{% if pub.award %} <span class="pub-award">{{ pub.award }}</span>{% endif %}{% if pub.media %} <span class="pub-media">{{ pub.media }}</span>{% endif %}</p>
 {% endif %}
 {% endfor %}
 {% endfor %}

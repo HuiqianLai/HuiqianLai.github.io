@@ -5,7 +5,7 @@ selected:
   - heading: Emotional Attachment to Conversational AI
     ids: [fastfood, desire-deference]
   - heading: LLM Behavior in Social Contexts
-    ids: [llm-sex, safe-scripted, entertainment-news, beyond-accuracy]
+    ids: [beyond-refusal, llm-sex, safe-scripted, entertainment-news, beyond-accuracy]
   - heading: Media, Popular Culture, and Politics
     ids: [eating-melons, industrialization, digital-witnessing]
 
@@ -13,6 +13,10 @@ selected:
 # Fields: citation (HTML ok; bold your own name), link (DOI / publisher), arxiv (optional), notes (optional, shown in red)
 
 journal:
+
+  - id: beyond-refusal
+    citation: "<strong>Lai, H.</strong>, & Ding, R. (2026). Beyond refusal: A cross-lingual audit of sexual boundary communication in large language models. <em>Telematics and Informatics</em>, <em>111</em>, Article 102488."
+    link: https://doi.org/10.1016/j.tele.2026.102488
 
   - id: beyond-accuracy
     citation: "<strong>Lai, H.</strong>, & Li, Y. (2026). Beyond Accuracy: Assessing the Information Quality of Large Language Models for Systematic Literature Reviews. <em>Telematics and Informatics</em>, 102447."
@@ -41,10 +45,12 @@ proceedings:
 
   - id: desire-deference
     citation: "<strong>Lai, H.</strong>, & Ding, R. (2027). Desirability Confirmation: Relational Sycophancy in AI Intimate Roleplay. <em>Proceedings of the 60th Hawaii International Conference on System Sciences (HICSS-60)</em>."
+    arxiv: https://arxiv.org/abs/2610.24265
     status: Accepted, camera-ready in preparation
 
   - id: digital-witnessing
     citation: "<strong>Lai, H.</strong>, & Ding, R. (2027). Source Attribution and Audience Uptake in Digital Witnessing: Evidence from a Chinese Diaspora Account on X. <em>Proceedings of the 60th Hawaii International Conference on System Sciences (HICSS-60)</em>."
+    arxiv: https://arxiv.org/abs/2610.24269
     status: Accepted, camera-ready in preparation
 
   - id: entertainment-news
