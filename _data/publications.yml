@@ -1,11 +1,9 @@
 # Homepage "Selected Publications": groups of entry ids, shown in this order.
 selected:
-  - heading: Public Understandings of AI
-    ids: [claude-watermark, keep4o]
-  - heading: Emotional Attachment to Conversational AI
-    ids: [fastfood, desire-deference]
-  - heading: LLM Behavior in Social Contexts
-    ids: [one-opening, beyond-refusal, llm-sex, safe-scripted, entertainment-news, beyond-accuracy]
+  - heading: Publics and AI Companies
+    ids: [claude-watermark, keep4o, fastfood]
+  - heading: LLM Evaluation and Auditing
+    ids: [one-opening, desire-deference, beyond-refusal, llm-sex, safe-scripted, entertainment-news, beyond-accuracy]
   - heading: Media, Popular Culture, and Politics
     ids: [eating-melons, industrialization, digital-witnessing]
 
