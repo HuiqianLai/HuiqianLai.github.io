@@ -52,8 +52,13 @@ Outside research, I enjoy hiking and traveling (Hakone and Melbourne are my favo
 <div class="edu">
 <div class="edu-item">
   <div class="edu-head"><span class="edu-school">Predicting Belief Evolution in Non-Ergodic Systems</span><span class="edu-date">Sep 2025 – present</span></div>
-  <div class="edu-degree">Student Researcher, Syracuse University · PI: <a href="https://ischool.syracuse.edu/joshua-introne/">Dr. Joshua Introne</a> · Funded by DARPA</div>
-  <div class="edu-note">Building NLP pipelines that extract, cluster, and track belief statements from 2M+ tweets using fine-tuned RoBERTa classifiers and LLM prompting.</div>
+  <div class="edu-degree">Research Assistant, Syracuse University · PI: <a href="https://ischool.syracuse.edu/joshua-introne/">Dr. Joshua Introne</a> · Funded by DARPA</div>
+  <ul class="edu-list">
+    <li>Built NLP pipelines for belief identification with LLM-assisted annotation and fine-tuned RoBERTa classifiers, processing about 293 million Reddit comments and 35 million news sentences.</li>
+    <li>Ran forecasting experiments on elections, political events, and protests in a VAE–Neural ODE framework, with temporal holdouts, cross-region validation, and bootstrap uncertainty estimates.</li>
+    <li>Tested model representations against static, GRU, and time-shuffled baselines, and found topic–stance conflation and apparent dynamics caused by denoising.</li>
+    <li>Developing a stance analysis pipeline that combines retweet-based community detection, semantic clustering, and LLM-assisted proposition extraction, with blinded human review and held-out evaluation.</li>
+  </ul>
 </div>
 </div>
 

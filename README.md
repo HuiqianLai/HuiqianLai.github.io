@@ -9,6 +9,7 @@ Personal homepage of Huiqian (Mia) Lai, built with Jekyll and the
 | ---------------------------- | -------------------------------------------- |
 | Name, title, links, avatar   | `_config.yml`                                |
 | About, news, teaching, media | `index.md`                                   |
+| Education, skills            | `education.md`                               |
 | Publications & talks         | `_data/publications.yml`                     |
 | Layout / styling             | `_layouts/homepage.html`, `assets/css/custom.css` |
 

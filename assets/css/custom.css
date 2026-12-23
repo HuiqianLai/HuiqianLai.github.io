@@ -71,11 +71,12 @@ section ul li { margin-bottom: 0.3rem; }
 .edu-date { flex: 0 0 auto; color: #999; font-size: 0.85rem; }
 .edu-degree { margin-top: 0.1rem; }
 .edu-note { margin-top: 0.1rem; color: #666; font-size: 0.92rem; }
+.edu-list { margin: 0.35rem 0 0; color: #666; font-size: 0.92rem; }
 @media (prefers-color-scheme: dark) {
   .edu-item { border-color: #33343f; }
   .edu-school { color: #eeeff0; }
   .edu-date { color: #9a9ba3; }
-  .edu-note { color: #b8b9c0; }
+  .edu-note, .edu-list { color: #b8b9c0; }
 }
 
 /* Doraemon badge */

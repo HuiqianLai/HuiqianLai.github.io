@@ -1,6 +1,6 @@
 ---
 layout: homepage
-title: Education
+title: Education & Skills
 permalink: /education/
 ---
 
@@ -31,3 +31,13 @@ permalink: /education/
 ## Before My Ph.D.
 
 I spent five years (2019–2024) as a software engineer in industry, including senior Android engineering roles at Qihoo 360, NetEase Games, Baidu, and WPS.
+
+## Skills
+
+- **Human-Centered Research:** User interviews, thematic analysis, content analysis, autoethnography, human annotation
+- **LLMs:** Evaluation and auditing, LLM-as-judge, multi-agent systems, prompt design, fine-tuning, retrieval-augmented generation (RAG), MCP
+- **NLP:** Text classification, stance detection, topic modeling (BERTopic), claim extraction, embedding clustering (UMAP, HDBSCAN), sentiment/emotion analysis, multilingual NLP
+- **Computational Social Science:** Large-scale social media analysis, social network analysis, community detection, LLM-based social simulation, event forecasting (VAE, Neural ODE)
+- **Causal Inference:** Propensity score matching, doubly robust estimation (cross-fit AIPW), sensitivity analysis
+- **Statistics:** Experimental design, mixed-effects and logistic regression, fixed effects, bootstrap inference, FDR correction, inter-rater reliability (Cohen's kappa, Krippendorff's alpha)
+- **Programming and Tools:** Python, R, SQL, Java, Kotlin, PyTorch, Hugging Face Transformers, OpenAI and Anthropic APIs, NetworkX, Selenium, BeautifulSoup, Git, LaTeX
