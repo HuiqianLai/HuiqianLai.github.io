@@ -4,7 +4,7 @@ selected:
     ids: [claude-watermark, keep4o, fastfood]
   - heading: LLM Evaluation and Auditing
     ids: [one-opening, desire-deference, beyond-refusal, llm-sex, safe-scripted, entertainment-news, beyond-accuracy]
-  - heading: Media, Popular Culture, and Politics
+  - heading: Chinese Digital Media and Popular Culture
     ids: [eating-melons, industrialization, digital-witnessing]
 
 # Full list (APA style) shown on /publications/, newest first within each group.
