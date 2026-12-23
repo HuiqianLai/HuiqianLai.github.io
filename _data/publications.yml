@@ -1,11 +1,11 @@
 # Homepage "Selected Publications": groups of entry ids, shown in this order.
 selected:
   - heading: Public Understandings of AI
-    ids: [keep4o]
+    ids: [claude-watermark, keep4o]
   - heading: Emotional Attachment to Conversational AI
     ids: [fastfood, desire-deference]
   - heading: LLM Behavior in Social Contexts
-    ids: [beyond-refusal, llm-sex, safe-scripted, entertainment-news, beyond-accuracy]
+    ids: [one-opening, beyond-refusal, llm-sex, safe-scripted, entertainment-news, beyond-accuracy]
   - heading: Media, Popular Culture, and Politics
     ids: [eating-melons, industrialization, digital-witnessing]
 
@@ -13,6 +13,11 @@ selected:
 # Fields: citation (HTML ok; bold your own name), link (DOI / publisher), arxiv (optional), notes (optional, shown in red)
 
 journal:
+
+  - id: claude-watermark
+    citation: "<strong>Lai, H.</strong>, & Ding, R. (2027). \"It's MY writing\": Making Sense of the Claude Watermark Controversy. <em>Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI '27)</em>."
+    arxiv: https://arxiv.org/abs/2612.31753
+    status: Conditionally accepted
 
   - id: beyond-refusal
     citation: "<strong>Lai, H.</strong>, & Ding, R. (2026). Beyond refusal: A cross-lingual audit of sexual boundary communication in large language models. <em>Telematics and Informatics</em>, <em>111</em>, Article 102488."
@@ -42,6 +47,10 @@ journal:
     media: Featured in <a href="https://www.bloomberg.com/news/newsletters/2026-02-13/openai-retires-controversial-4o-ai-model-angering-loyal-users" target="_blank" rel="noopener">Bloomberg</a>, <a href="https://www.wired.com/story/openai-nuking-4o-model-china-chatgpt-fans-arent-ok/" target="_blank" rel="noopener">WIRED</a>, <a href="https://www.liberation.fr/lifestyle/intimites/apres-la-suppression-du-chatgpt-boyfriend-larnaque-dune-version-adulte-pour-ses-utilisateurs-20260307_UWEVQSHRYNACLBJVI5WBUXALBU/" target="_blank" rel="noopener">Libération</a>, <a href="https://spectrum.ieee.org/ai-companion-relationships" target="_blank" rel="noopener">IEEE Spectrum</a>, <a href="https://gizmodo.com/openai-users-launch-movement-to-save-most-sycophantic-version-of-chatgpt-2000721971" target="_blank" rel="noopener">Gizmodo</a>, <a href="https://www.techradar.com/ai-platforms-assistants/chatgpt/im-grieving-openai-has-switched-off-chatgpt-4o-and-angry-users-are-backing-a-keep4o-campaign-to-restore-it" target="_blank" rel="noopener">TechRadar</a>, <a href="https://the-decoder.com/new-research-suggests-ai-model-updates-are-now-significant-social-events-involving-real-mourning/" target="_blank" rel="noopener">The Decoder</a>, <a href="https://www.indiatribune.com/public/users-mourn-the-loss-of-their-romantic-companion-as-openai-retires-gpt-4o-model" target="_blank" rel="noopener">India Tribune</a>, <a href="https://www.mittrchina.com/news/detail/15936" target="_blank" rel="noopener">DeepTech</a>, and <a href="https://en.wikipedia.org/wiki/GPT-4o#cite_note-52" target="_blank" rel="noopener">Wikipedia</a>
 
 proceedings:
+
+  - id: one-opening
+    citation: "<strong>Lai, H.</strong>, & Han, S. (2027). One Opening, Many Agents: Majority Following Without New Posts in LLM Forums. <em>3rd Social Simulation with LLMs Workshop: From Proxies to Populations (SocialSim '27)</em>, co-located with AAAI 2027."
+    status: Accepted
 
   - id: desire-deference
     citation: "<strong>Lai, H.</strong>, & Ding, R. (2027). Desirability Confirmation: Relational Sycophancy in AI Intimate Roleplay. <em>Proceedings of the 60th Hawaii International Conference on System Sciences (HICSS-60)</em>."
